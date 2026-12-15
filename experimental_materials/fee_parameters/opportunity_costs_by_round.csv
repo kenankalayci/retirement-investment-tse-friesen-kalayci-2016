@@ -1,0 +1,11 @@
+Account,Company,Round1_AUD,Round2_AUD,Round3_AUD,Round4_AUD,Round5_AUD,Round6_AUD
+Account X,Company 1 (Highest fee),-2.36,-2.35,-2.39,-2.86,-3.26,-3.29
+Account X,Company 2 (Second lowest fee),-1.47,-1.46,-1.50,-2.05,-2.13,-2.05
+Account X,Company 3 (Lowest fee),0.00,0.00,0.00,0.00,0.00,0.00
+Account Y,Company 1 (Highest fee),-2.34,-2.13,-1.99,-3.52,-3.29,-3.46
+Account Y,Company 2 (Second lowest fee),-1.17,-1.37,-1.19,-2.64,-2.38,-2.34
+Account Y,Company 3 (Lowest fee),0.00,0.00,0.00,0.00,0.00,0.00
+Account Z,Company 1 (Highest fee),-2.43,-2.08,-2.40,-3.87,-4.43,-3.91
+Account Z,Company 2 (Second lowest fee),-1.62,-1.45,-1.59,-2.65,-3.37,-2.46
+Account Z,Company 3 (Lowest fee),0.00,0.00,0.00,0.00,0.00,0.00
+Default,Default (vs. lowest-fee Account X),-6.37,-4.50,-4.42,-5.06,-6.42,-7.91

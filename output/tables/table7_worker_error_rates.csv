@@ -1,0 +1,5 @@
+Type_of_error,All_Complex_Workers_pct,Complex_Unearned_Workers_pct,Complex_Earned_Workers_pct,Complex_Unearned_Students_pct,Complex_Earned_Students_pct
+"No error (lowest fee)",49.06,52.38,45.83,56.67,52.22
+"Second lowest fee",19.01,16.19,21.76,12.22,14.44
+"Highest fee",16.67,17.14,16.20,12.22,15.00
+"Default error",15.26,14.29,16.20,18.89,18.33

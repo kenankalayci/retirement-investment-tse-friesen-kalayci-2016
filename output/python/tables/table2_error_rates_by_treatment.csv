@@ -1,0 +1,5 @@
+Type_of_error,Simple_Unearned_pct,Simple_Earned_pct,Complex_Unearned_pct,Complex_Earned_pct
+No error (lowest fee),71.67,80.56,56.67,52.22
+Second lowest fee,5.56,10.0,12.22,14.44
+Highest fee,11.11,3.33,12.22,15.0
+Default error,11.67,6.11,18.89,18.33

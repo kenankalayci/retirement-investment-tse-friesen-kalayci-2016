@@ -1,0 +1,81 @@
+Paper_Location,Test_Description,Unit_of_Analysis,Test_Type,Statistic_z,p_value
+"Footnote 5","Earnings: Complex vs Simple","Pooled (N=720)","Wilcoxon ranksum", 4.001,0.0001
+"Footnote 5","Earnings: Earned vs Unearned","Pooled (N=720)","Wilcoxon ranksum",-1.998,0.0457
+"Footnote 5","Earnings R1: Complex vs Simple","Round 1 (N=120)","Wilcoxon ranksum", 3.135,0.0017
+"Footnote 5","Earnings R2: Complex vs Simple","Round 2 (N=120)","Wilcoxon ranksum", 3.303,0.0010
+"Footnote 5","Earnings R3: Complex vs Simple","Round 3 (N=120)","Wilcoxon ranksum", 3.529,0.0004
+"Footnote 5","Earnings R4: Complex vs Simple","Round 4 (N=120)","Wilcoxon ranksum", 0.816,0.4145
+"Footnote 5","Earnings R5: Complex vs Simple","Round 5 (N=120)","Wilcoxon ranksum", 0.684,0.4941
+"Footnote 5","Earnings R6: Complex vs Simple","Round 6 (N=120)","Wilcoxon ranksum", 3.540,0.0004
+"Footnote 5","Earnings R6: Earned vs Unearned","Round 6 (N=120)","Wilcoxon ranksum",-1.850,0.0643
+"Footnote 5 (check)","Earnings: Complex vs Simple","Subject avg (N=120)","Wilcoxon ranksum", 2.750,0.0060
+"Footnote 5 (check)","Earnings: Earned vs Unearned","Subject avg (N=120)","Wilcoxon ranksum",-1.855,0.0635
+"Section 3.2","erroris1: Complex vs Simple","Subject avg","Wilcoxon ranksum",-5.019,0.0000
+"Section 3.2","default_choice: Complex vs Simple","Subject avg","Wilcoxon ranksum",-3.263,0.0011
+"Section 3.2","Acc_ChoseZ: Complex vs Simple","Subject avg","Wilcoxon ranksum", 0.351,0.7254
+"Section 3.2","Error R1: Complex vs Simple","Round 1 (N=120)","Wilcoxon ranksum",-3.514,0.0004
+"Section 3.2","Default R1: Complex vs Simple","Round 1 (N=120)","Wilcoxon ranksum",-2.911,0.0036
+"Section 3.2","ChoseZ R1: Complex vs Simple","Round 1 (active)","Wilcoxon ranksum", 0.090,0.9282
+"Section 3.2","Error R2: Complex vs Simple","Round 2 (N=120)","Wilcoxon ranksum",-4.020,0.0001
+"Section 3.2","Default R2: Complex vs Simple","Round 2 (N=120)","Wilcoxon ranksum",-2.241,0.0250
+"Section 3.2","ChoseZ R2: Complex vs Simple","Round 2 (active)","Wilcoxon ranksum", 0.811,0.4175
+"Section 3.2","Error R3: Complex vs Simple","Round 3 (N=120)","Wilcoxon ranksum",-4.453,0.0000
+"Section 3.2","Default R3: Complex vs Simple","Round 3 (N=120)","Wilcoxon ranksum",-2.265,0.0235
+"Section 3.2","ChoseZ R3: Complex vs Simple","Round 3 (active)","Wilcoxon ranksum", 1.354,0.1758
+"Section 3.2","Error R4: Complex vs Simple","Round 4 (N=120)","Wilcoxon ranksum",-1.959,0.0501
+"Section 3.2","Default R4: Complex vs Simple","Round 4 (N=120)","Wilcoxon ranksum",-1.035,0.3005
+"Section 3.2","ChoseZ R4: Complex vs Simple","Round 4 (active)","Wilcoxon ranksum",-0.213,0.8315
+"Section 3.2","Error R5: Complex vs Simple","Round 5 (N=120)","Wilcoxon ranksum",-0.212,0.8318
+"Section 3.2","Default R5: Complex vs Simple","Round 5 (N=120)","Wilcoxon ranksum",-0.345,0.7300
+"Section 3.2","ChoseZ R5: Complex vs Simple","Round 5 (active)","Wilcoxon ranksum",-0.470,0.6383
+"Section 3.2","Error R6: Complex vs Simple","Round 6 (N=120)","Wilcoxon ranksum",-0.718,0.4729
+"Section 3.2","Default R6: Complex vs Simple","Round 6 (N=120)","Wilcoxon ranksum", 0.345,0.7300
+"Section 3.2","ChoseZ R6: Complex vs Simple","Round 6 (active)","Wilcoxon ranksum", 0.861,0.3893
+"Section 3.2/3.3","erroris1 R1 vs R6: All Students","Paired subjects","Wilcoxon signrank", 6.682,0.0000
+"Section 3.2/3.3","default_choice R1 vs R6: All Students","Paired subjects","Wilcoxon signrank", 4.629,0.0000
+"Section 3.2/3.3","Acc_ChoseZ R1 vs R6: All Students","Paired subjects","Wilcoxon signrank",-3.402,0.0007
+"Section 3.2/3.3","erroris1 R1 vs R6: Simple-Unearned","Paired subjects","Wilcoxon signrank", 2.530,0.0114
+"Section 3.2/3.3","default_choice R1 vs R6: Simple-Unearned","Paired subjects","Wilcoxon signrank", 1.265,0.2059
+"Section 3.2/3.3","Acc_ChoseZ R1 vs R6: Simple-Unearned","Paired subjects","Wilcoxon signrank",-1.414,0.1573
+"Section 3.2/3.3","erroris1 R1 vs R6: Simple-Earned","Paired subjects","Wilcoxon signrank", 2.714,0.0067
+"Section 3.2/3.3","default_choice R1 vs R6: Simple-Earned","Paired subjects","Wilcoxon signrank", 1.134,0.2568
+"Section 3.2/3.3","Acc_ChoseZ R1 vs R6: Simple-Earned","Paired subjects","Wilcoxon signrank",-2.646,0.0082
+"Section 3.2/3.3","erroris1 R1 vs R6: Complex-Unearned","Paired subjects","Wilcoxon signrank", 3.771,0.0002
+"Section 3.2/3.3","default_choice R1 vs R6: Complex-Unearned","Paired subjects","Wilcoxon signrank", 2.887,0.0039
+"Section 3.2/3.3","Acc_ChoseZ R1 vs R6: Complex-Unearned","Paired subjects","Wilcoxon signrank",-0.816,0.4142
+"Section 3.2/3.3","erroris1 R1 vs R6: Complex-Earned","Paired subjects","Wilcoxon signrank", 4.123,0.0000
+"Section 3.2/3.3","default_choice R1 vs R6: Complex-Earned","Paired subjects","Wilcoxon signrank", 3.606,0.0003
+"Section 3.2/3.3","Acc_ChoseZ R1 vs R6: Complex-Earned","Paired subjects","Wilcoxon signrank",-1.890,0.0588
+"Section 3.3","erroris1: Earned vs Unearned (All)","Subject avg","Wilcoxon ranksum", 0.574,0.5659
+"Section 3.3","default_choice: Earned vs Unearned (All)","Subject avg","Wilcoxon ranksum", 1.262,0.2070
+"Section 3.3","Acc_ChoseZ: Earned vs Unearned (All)","Subject avg","Wilcoxon ranksum",-1.686,0.0917
+"Section 3.3","Acc_ChoseY: Earned vs Unearned (All)","Subject avg","Wilcoxon ranksum", 1.046,0.2955
+"Section 3.3","Acc_ChoseX: Earned vs Unearned (All)","Subject avg","Wilcoxon ranksum", 0.977,0.3285
+"Section 3.3","erroris1: Simple-Earned vs Simple-Unearned","Subject avg (N=60)","Wilcoxon ranksum", 1.219,0.2227
+"Section 3.3","erroris1: Complex-Earned vs Complex-Unearned","Subject avg (N=60)","Wilcoxon ranksum",-0.578,0.5632
+"Section 3.3","default_choice: Simple-Earned vs Simple-Unearned","Subject avg (N=60)","Wilcoxon ranksum", 1.652,0.0985
+"Section 3.3","default_choice: Complex-Earned vs Complex-Unearned","Subject avg (N=60)","Wilcoxon ranksum", 0.274,0.7840
+"Section 3.3","Acc_ChoseZ: Simple-Earned vs Simple-Unearned","Subject avg (N=60)","Wilcoxon ranksum",-1.816,0.0693
+"Section 3.3","Acc_ChoseZ: Complex-Earned vs Complex-Unearned","Subject avg (N=60)","Wilcoxon ranksum",-0.598,0.5496
+"Section 3.3 (p.41)","Acc_ChoseY: Earned vs Unearned","Pooled active (N=621)","Wilcoxon ranksum", 1.758,0.0787
+"Footnote 10","Acc_ChoseZ R4: Earned vs Unearned","Round 4 (active)","Wilcoxon ranksum",-1.756,0.0791
+"Section 3.3 (p.42)","Acc_ChoseZ R6: Simple-Earned vs Simple-Unearned","Round 6 Simple (active)","Wilcoxon ranksum",-2.010,0.0445
+"Section 4.2","erroris1: Workers vs Students (Complex)","Pooled","Wilcoxon ranksum",-1.504,0.1327
+"Section 4.2","default_choice: Workers vs Students (Complex)","Pooled","Wilcoxon ranksum", 1.252,0.2105
+"Section 4.2","Acc_ChoseZ: Workers vs Students (Complex)","Pooled","Wilcoxon ranksum", 0.792,0.4281
+"Section 4.2 (p.44)","Error R6: Workers vs Students (Complex)","Round 6 (N=131)","Wilcoxon ranksum",-1.756,0.0790
+"Section 4.2 (check)","erroris1: Workers vs Students (Complex)","Subject avg","Wilcoxon ranksum",-1.760,0.0785
+"Section 4.2 (check)","default_choice: Workers vs Students (Complex)","Subject avg","Wilcoxon ranksum", 0.721,0.4709
+"Section 4.2 (check)","Acc_ChoseZ: Workers vs Students (Complex)","Subject avg","Wilcoxon ranksum", 0.602,0.5473
+"Section 4.2 (p.44)","erroris1: Workers Earned vs Unearned","Pooled","Wilcoxon ranksum",-1.350,0.1770
+"Section 4.2 (p.44)","default_choice: Workers Earned vs Unearned","Pooled","Wilcoxon ranksum",-0.550,0.5825
+"Section 4.2 (p.44)","Acc_ChoseZ: Workers Earned vs Unearned","Pooled","Wilcoxon ranksum", 0.695,0.4872
+"Footnote 14","Error R3: Workers Earned vs Unearned","Round 3 (N=71)","Wilcoxon ranksum",-2.236,0.0253
+"Footnote 14","Default R3: Workers Earned vs Unearned","Round 3 (N=71)","Wilcoxon ranksum", 1.403,0.1607
+"Section 4.2 (check)","erroris1: Workers Earned vs Unearned","Subject avg (N=71)","Wilcoxon ranksum",-1.170,0.2421
+"Section 4.2 (check)","default_choice: Workers Earned vs Unearned","Subject avg (N=71)","Wilcoxon ranksum",-0.765,0.4440
+"Section 4.2 (check)","Acc_ChoseZ: Workers Earned vs Unearned","Subject avg (N=71)","Wilcoxon ranksum", 0.426,0.6700
+"Section 4.2 (p.44)","Error R1 vs R6: All Workers","Paired subjects (N=71)","Wilcoxon signrank", 5.246,0.0000
+"Section 4.2 (p.44)","Default R1 vs R6: All Workers","Paired subjects (N=71)","Wilcoxon signrank", 5.657,0.0000
+"Section 4.2 (p.44)","Acc_ChoseZ R1 vs R6: Complex-Earned Workers","Paired subjects","Wilcoxon signrank",-2.530,0.0114
+"Section 4.2 (p.44)","Acc_ChoseZ R1 vs R6: Complex-Unearned Workers","Paired subjects","Wilcoxon signrank",-1.414,0.1573

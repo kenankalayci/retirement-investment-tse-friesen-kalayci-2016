@@ -1,0 +1,902 @@
+{
+  "nonparametric_tests_summary.csv": {
+    "columns": [
+      "Paper_Location",
+      "Test_Description",
+      "Unit_of_Analysis",
+      "Test_Type",
+      "Statistic_z",
+      "p_value"
+    ],
+    "keys": [
+      [
+        "Footnote 5",
+        "Earnings: Complex vs Simple",
+        "Pooled (N=720)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings: Earned vs Unearned",
+        "Pooled (N=720)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R1: Complex vs Simple",
+        "Round 1 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R2: Complex vs Simple",
+        "Round 2 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R3: Complex vs Simple",
+        "Round 3 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R4: Complex vs Simple",
+        "Round 4 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R5: Complex vs Simple",
+        "Round 5 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R6: Complex vs Simple",
+        "Round 6 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5",
+        "Earnings R6: Earned vs Unearned",
+        "Round 6 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5 (check)",
+        "Earnings: Complex vs Simple",
+        "Subject avg (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 5 (check)",
+        "Earnings: Earned vs Unearned",
+        "Subject avg (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "erroris1: Complex vs Simple",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "default_choice: Complex vs Simple",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Acc_ChoseZ: Complex vs Simple",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R1: Complex vs Simple",
+        "Round 1 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R1: Complex vs Simple",
+        "Round 1 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R1: Complex vs Simple",
+        "Round 1 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R2: Complex vs Simple",
+        "Round 2 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R2: Complex vs Simple",
+        "Round 2 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R2: Complex vs Simple",
+        "Round 2 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R3: Complex vs Simple",
+        "Round 3 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R3: Complex vs Simple",
+        "Round 3 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R3: Complex vs Simple",
+        "Round 3 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R4: Complex vs Simple",
+        "Round 4 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R4: Complex vs Simple",
+        "Round 4 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R4: Complex vs Simple",
+        "Round 4 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R5: Complex vs Simple",
+        "Round 5 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R5: Complex vs Simple",
+        "Round 5 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R5: Complex vs Simple",
+        "Round 5 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Error R6: Complex vs Simple",
+        "Round 6 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "Default R6: Complex vs Simple",
+        "Round 6 (N=120)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2",
+        "ChoseZ R6: Complex vs Simple",
+        "Round 6 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.2/3.3",
+        "erroris1 R1 vs R6: All Students",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "default_choice R1 vs R6: All Students",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "Acc_ChoseZ R1 vs R6: All Students",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "erroris1 R1 vs R6: Simple-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "default_choice R1 vs R6: Simple-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "Acc_ChoseZ R1 vs R6: Simple-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "erroris1 R1 vs R6: Simple-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "default_choice R1 vs R6: Simple-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "Acc_ChoseZ R1 vs R6: Simple-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "erroris1 R1 vs R6: Complex-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "default_choice R1 vs R6: Complex-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "Acc_ChoseZ R1 vs R6: Complex-Unearned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "erroris1 R1 vs R6: Complex-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "default_choice R1 vs R6: Complex-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.2/3.3",
+        "Acc_ChoseZ R1 vs R6: Complex-Earned",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 3.3",
+        "erroris1: Earned vs Unearned (All)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "default_choice: Earned vs Unearned (All)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "Acc_ChoseZ: Earned vs Unearned (All)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "Acc_ChoseY: Earned vs Unearned (All)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "Acc_ChoseX: Earned vs Unearned (All)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "erroris1: Simple-Earned vs Simple-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "erroris1: Complex-Earned vs Complex-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "default_choice: Simple-Earned vs Simple-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "default_choice: Complex-Earned vs Complex-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "Acc_ChoseZ: Simple-Earned vs Simple-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3",
+        "Acc_ChoseZ: Complex-Earned vs Complex-Unearned",
+        "Subject avg (N=60)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3 (p.41)",
+        "Acc_ChoseY: Earned vs Unearned",
+        "Pooled active (N=621)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 10",
+        "Acc_ChoseZ R4: Earned vs Unearned",
+        "Round 4 (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 3.3 (p.42)",
+        "Acc_ChoseZ R6: Simple-Earned vs Simple-Unearned",
+        "Round 6 Simple (active)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2",
+        "erroris1: Workers vs Students (Complex)",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2",
+        "default_choice: Workers vs Students (Complex)",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2",
+        "Acc_ChoseZ: Workers vs Students (Complex)",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Error R6: Workers vs Students (Complex)",
+        "Round 6 (N=131)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "erroris1: Workers vs Students (Complex)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "default_choice: Workers vs Students (Complex)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "Acc_ChoseZ: Workers vs Students (Complex)",
+        "Subject avg",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "erroris1: Workers Earned vs Unearned",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "default_choice: Workers Earned vs Unearned",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Acc_ChoseZ: Workers Earned vs Unearned",
+        "Pooled",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 14",
+        "Error R3: Workers Earned vs Unearned",
+        "Round 3 (N=71)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Footnote 14",
+        "Default R3: Workers Earned vs Unearned",
+        "Round 3 (N=71)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "erroris1: Workers Earned vs Unearned",
+        "Subject avg (N=71)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "default_choice: Workers Earned vs Unearned",
+        "Subject avg (N=71)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (check)",
+        "Acc_ChoseZ: Workers Earned vs Unearned",
+        "Subject avg (N=71)",
+        "Wilcoxon ranksum"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Error R1 vs R6: All Workers",
+        "Paired subjects (N=71)",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Default R1 vs R6: All Workers",
+        "Paired subjects (N=71)",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Acc_ChoseZ R1 vs R6: Complex-Earned Workers",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ],
+      [
+        "Section 4.2 (p.44)",
+        "Acc_ChoseZ R1 vs R6: Complex-Unearned Workers",
+        "Paired subjects",
+        "Wilcoxon signrank"
+      ]
+    ]
+  },
+  "robustness_regressions.csv": {
+    "columns": [
+      "Variable",
+      "Default_All_coef",
+      "Default_All_se",
+      "Default_All_p",
+      "Err_NoR1_coef",
+      "Err_NoR1_se",
+      "Err_NoR1_p",
+      "Z_NoR1_coef",
+      "Z_NoR1_se",
+      "Z_NoR1_p"
+    ],
+    "keys": [
+      [
+        "trend"
+      ],
+      [
+        "simple"
+      ],
+      [
+        "housemoney"
+      ],
+      [
+        "male"
+      ],
+      [
+        "age"
+      ],
+      [
+        "australian"
+      ],
+      [
+        "highereducation"
+      ],
+      [
+        "renting"
+      ],
+      [
+        "economics"
+      ],
+      [
+        "student_employed"
+      ],
+      [
+        "finq_errorI"
+      ],
+      [
+        "_cons"
+      ],
+      [
+        "N_obs"
+      ]
+    ]
+  },
+  "table1_aggregate_error_rates.csv": {
+    "columns": [
+      "Type_of_error",
+      "All_treatments_pct",
+      "Complex_pct",
+      "Simple_pct",
+      "Unearned_money_pct",
+      "Earned_money_pct"
+    ],
+    "keys": [
+      [
+        "No error (lowest fee)"
+      ],
+      [
+        "Second lowest fee"
+      ],
+      [
+        "Highest fee"
+      ],
+      [
+        "Default error"
+      ]
+    ]
+  },
+  "table2_error_rates_by_treatment.csv": {
+    "columns": [
+      "Type_of_error",
+      "Simple_Unearned_pct",
+      "Simple_Earned_pct",
+      "Complex_Unearned_pct",
+      "Complex_Earned_pct"
+    ],
+    "keys": [
+      [
+        "No error (lowest fee)"
+      ],
+      [
+        "Second lowest fee"
+      ],
+      [
+        "Highest fee"
+      ],
+      [
+        "Default error"
+      ]
+    ]
+  },
+  "table3_average_account_choices.csv": {
+    "columns": [
+      "Account_choice",
+      "All_treatments_pct",
+      "Complex_pct",
+      "Simple_pct",
+      "Unearned_money_pct",
+      "Earned_money_pct"
+    ],
+    "keys": [
+      [
+        "Account X"
+      ],
+      [
+        "Account Y"
+      ],
+      [
+        "Account Z"
+      ]
+    ]
+  },
+  "table4_account_choices_by_treatment.csv": {
+    "columns": [
+      "Account_choice",
+      "Simple_Unearned_pct",
+      "Simple_Earned_pct",
+      "Complex_Unearned_pct",
+      "Complex_Earned_pct"
+    ],
+    "keys": [
+      [
+        "Account X"
+      ],
+      [
+        "Account Y"
+      ],
+      [
+        "Account Z"
+      ]
+    ]
+  },
+  "table5_probit_regressions.csv": {
+    "columns": [
+      "Variable",
+      "Err_M1_coef",
+      "Err_M1_se",
+      "Err_M1_p",
+      "Err_M2_coef",
+      "Err_M2_se",
+      "Err_M2_p",
+      "Z_M1_coef",
+      "Z_M1_se",
+      "Z_M1_p",
+      "Z_M2_coef",
+      "Z_M2_se",
+      "Z_M2_p"
+    ],
+    "keys": [
+      [
+        "trend"
+      ],
+      [
+        "simple"
+      ],
+      [
+        "housemoney"
+      ],
+      [
+        "male"
+      ],
+      [
+        "age"
+      ],
+      [
+        "australian"
+      ],
+      [
+        "highereducation"
+      ],
+      [
+        "renting"
+      ],
+      [
+        "economics"
+      ],
+      [
+        "student_employed"
+      ],
+      [
+        "finq_errorI"
+      ],
+      [
+        "_cons"
+      ],
+      [
+        "N_obs"
+      ],
+      [
+        "N_subjects"
+      ],
+      [
+        "Log_pseudolikelihood"
+      ]
+    ],
+    "blanks": {
+      "trend": [],
+      "simple": [],
+      "housemoney": [],
+      "male": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "age": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "australian": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "highereducation": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "renting": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "economics": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "student_employed": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "finq_errorI": [
+        "Err_M1_coef",
+        "Err_M1_se",
+        "Err_M1_p",
+        "Z_M1_coef",
+        "Z_M1_se",
+        "Z_M1_p"
+      ],
+      "_cons": [],
+      "N_obs": [
+        "Err_M1_se",
+        "Err_M1_p",
+        "Err_M2_se",
+        "Err_M2_p",
+        "Z_M1_se",
+        "Z_M1_p",
+        "Z_M2_se",
+        "Z_M2_p"
+      ],
+      "N_subjects": [
+        "Err_M1_se",
+        "Err_M1_p",
+        "Err_M2_se",
+        "Err_M2_p",
+        "Z_M1_se",
+        "Z_M1_p",
+        "Z_M2_se",
+        "Z_M2_p"
+      ],
+      "Log_pseudolikelihood": [
+        "Err_M1_se",
+        "Err_M1_p",
+        "Err_M2_se",
+        "Err_M2_p",
+        "Z_M1_se",
+        "Z_M1_p",
+        "Z_M2_se",
+        "Z_M2_p"
+      ]
+    }
+  },
+  "table6_students_vs_workers.csv": {
+    "columns": [
+      "Variable",
+      "Description",
+      "Students_mean",
+      "Students_sd",
+      "Students_N",
+      "Workers_mean",
+      "Workers_sd",
+      "Workers_N",
+      "Wilcoxon_p"
+    ],
+    "keys": [
+      [
+        "male"
+      ],
+      [
+        "age"
+      ],
+      [
+        "australian"
+      ],
+      [
+        "asiaborn"
+      ],
+      [
+        "liveausLONG"
+      ],
+      [
+        "liveausSHORT"
+      ],
+      [
+        "renting"
+      ],
+      [
+        "mort_own"
+      ],
+      [
+        "undergraduate"
+      ],
+      [
+        "postgraduate"
+      ],
+      [
+        "super_accI"
+      ],
+      [
+        "quizerrI"
+      ],
+      [
+        "finq_errorI"
+      ],
+      [
+        "finq_errorI_nonmissing"
+      ]
+    ]
+  },
+  "table7_worker_error_rates.csv": {
+    "columns": [
+      "Type_of_error",
+      "All_Complex_Workers_pct",
+      "Complex_Unearned_Workers_pct",
+      "Complex_Earned_Workers_pct",
+      "Complex_Unearned_Students_pct",
+      "Complex_Earned_Students_pct"
+    ],
+    "keys": [
+      [
+        "No error (lowest fee)"
+      ],
+      [
+        "Second lowest fee"
+      ],
+      [
+        "Highest fee"
+      ],
+      [
+        "Default error"
+      ]
+    ]
+  },
+  "table8_worker_account_choices.csv": {
+    "columns": [
+      "Account_choice",
+      "All_Complex_Workers_pct",
+      "Complex_Unearned_Workers_pct",
+      "Complex_Earned_Workers_pct",
+      "Complex_Students_pct"
+    ],
+    "keys": [
+      [
+        "Account X"
+      ],
+      [
+        "Account Y"
+      ],
+      [
+        "Account Z"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+Type_of_error,All_treatments_pct,Complex_pct,Simple_pct,Unearned_money_pct,Earned_money_pct
+No error (lowest fee),65.28,54.44,76.11,64.17,66.39
+Second lowest fee,10.56,13.33,7.78,8.89,12.22
+Highest fee,10.42,13.61,7.22,11.67,9.17
+Default error,13.75,18.61,8.89,15.28,12.22
