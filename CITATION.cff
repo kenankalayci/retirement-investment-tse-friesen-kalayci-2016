@@ -1,0 +1,28 @@
+cff-version: "1.2.0"
+message: "Please cite the original article below and identify the repository commit used in your analysis."
+title: "Replication package for Complexity and asset legitimacy in retirement investment"
+type: dataset
+authors:
+  - family-names: Tse
+    given-names: Alan
+  - family-names: Friesen
+    given-names: Lana
+  - family-names: Kalaycı
+    given-names: Kenan
+repository-code: "https://github.com/kenankalayci/retirement-investment-tse-friesen-kalayci-2016"
+preferred-citation:
+  type: article
+  title: "Complexity and asset legitimacy in retirement investment"
+  authors:
+    - family-names: Tse
+      given-names: Alan
+    - family-names: Friesen
+      given-names: Lana
+    - family-names: Kalaycı
+      given-names: Kenan
+  journal: "Journal of Behavioral and Experimental Economics"
+  year: 2016
+  volume: 60
+  start: 35
+  end: 48
+  doi: "10.1016/j.socec.2015.12.001"

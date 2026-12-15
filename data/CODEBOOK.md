@@ -33,7 +33,8 @@ This codebook describes the variables in `data/raw/experiment_raw.{dta,csv}` (89
 | Variable | Dataset | Values / Description |
 |---|---|---|
 | `account` | Raw & Processed | Chosen account: `0` = Default (out of time / passive), `1` = Account X (defensive: 6.23%–7.31%), `2` = Account Y (balanced: 4.23%–9.81%), `3` = Account Z (high growth: 2.13%–14.51%), `4` = Default (active choice). |
-| `company` | Raw & Processed | Chosen company (`0` = Default, `1`–`3` = Company 1–3). |
+| `company` | Raw & Processed | Displayed choice. `0` = timeout, `1`–`3` = company number on screen, `4` = explicitly selected default. The lowest-fee company in rounds 1–6 was respectively 3, 1, 2, 3, 1, 2. |
+| `c_n_a` | Raw & Processed | Internal choice code. Within each group, codes follow account order X, Y, Z. Codes 1–3 denote the highest fee, 4–6 the middle fee and 7–9 the lowest fee. Code 0 denotes a timeout and 10 an explicit default. |
 | `error` | Raw & Processed | Detailed error classification: `0` = No error (lowest fee), `1` = Second lowest fee, `2` = Highest fee, `3` = Default (active choice), `4` = Default (passive / out of time). |
 | `err_cat` | Processed | 4-category error variable combining active & passive defaults (`0`–`3`, used in Tables 1, 2, 7). |
 | `erroris1` | Processed | Binary decision error indicator (`1` if `error != 0`, `0` if lowest-fee company chosen). |
@@ -44,7 +45,7 @@ This codebook describes the variables in `data/raw/experiment_raw.{dta,csv}` (89
 | `total_fee`, `total_fee_take_home` | Raw & Processed | Total fees paid over 30 years in `$E` and `AUD`. |
 | `oppcost`, `oppcost_take_home` | Raw & Processed | Opportunity cost (compounded closing-balance loss relative to lowest-fee option for chosen account type) in `$E` and `AUD`. |
 | `conversion` | Raw & Processed | Exchange rate (`10000` `$E/AUD` for students; `7000` `$E/AUD` for workers). |
-| `return_default`, `return_x1`–`return_z3`, `total_fee_default`, `total_fee_x1`–`total_fee_z3` | Raw & Processed | Counterfactual 30-year closing balances and fees for all 10 available options in each round. |
+| `return_default`, `return_x1`–`return_z3`, `total_fee_default`, `total_fee_x1`–`total_fee_z3` | Raw & Processed | Counterfactual 30-year closing balances and fees for all 10 available options in each round. For each account, suffixes 1, 2 and 3 denote highest, middle and lowest fees respectively. Displayed company numbers rotate across rounds. |
 
 ---
 

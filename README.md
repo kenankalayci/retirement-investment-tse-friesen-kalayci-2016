@@ -46,7 +46,8 @@ Using a computerized laboratory experiment at the University of Queensland (120 
 ## Repository Structure
 
 ```text
-replication_package/
+retirement-investment-tse-friesen-kalayci-2016/
+├── CITATION.cff                       # Citation metadata and preferred article citation
 ├── README.md                          # Documentation, citation, instructions, and replication notes
 ├── LICENSE                            # Dual license: MIT (code) + CC-BY-4.0 (data & materials)
 ├── master.do                          # Single entry-point Stata replication script
@@ -92,7 +93,30 @@ replication_package/
   - Fine-grained categorical demographic variables (`birth`, `length`, `accom`, `degree`, `industry`, and `occup`) were **coarsened** to the minimum granularity required to reproduce every table, regression, and in-text statistic (including Section 4.1 industry and occupation shares), eliminating single-observation categories.
   - Exact student ages enter the Table 5 regressions. Worker ages are suppressed in both raw and processed records. Among 71 workers, 35 have unique combinations of gender, birth region, education, industry and occupation. Including exact age would raise that count to 67. Other fields can also distinguish individuals. These counts describe this sample and do not establish anonymity.
 - **Table 6 age comparison.** Both pipelines calculate the worker mean, sample standard deviation and two-sided Wilcoxon p-value from [aggregate inputs](data/raw/table6_age_summary.csv). The [codebook](data/CODEBOOK.md#table-6-age-aggregates) describes the calculation. Reconstructing the pooled ranks from individual records requires the private data.
-- **Note for public archiving:** Prior to public release under the attached licenses, the authors should confirm that institutional ethics/consent approvals and any third-party experimental materials permissions (e.g., encryption task adaptation) permit public redistribution, and archive the tagged GitHub release on Zenodo (or an institutional repository) to obtain a permanent DOI.
+- **Availability and reuse.** This repository provides disclosure-controlled records, analysis code and experimental materials under the terms in [LICENSE](LICENSE). The original participant records and payment files are excluded. Please cite the [article](https://doi.org/10.1016/j.socec.2015.12.001) and identify the commit used for your analysis. See [CITATION.cff](CITATION.cff) for citation metadata.
+
+---
+
+## Fee tables, presentation order and scoring
+
+The [trial data](data/raw/experiment_raw.csv) contain one row per participant (`subject`) and round (`period`). All 191 participants saw the six fee tables for their treatment in the same order. Table identity and practice therefore vary together. Differences in accuracy across rounds cannot isolate problem difficulty from learning.
+
+Participants could choose any account (X, Y or Z) according to their risk preferences. The objectively correct decision was to select the lowest-fee company for that account. The same company minimized fees for all three accounts in a given round. Both deliberate defaults and timeouts count as errors.
+
+| Round | Lowest-fee company on screen | Simple students (correct / 60) | Complex students (correct / 60) | Complex workers (correct / 71) |
+|---|---:|---:|---:|---:|
+| 1 | 3 | 34 | 15 | 13 |
+| 2 | 1 | 44 | 22 | 24 |
+| 3 | 2 | 48 | 24 | 33 |
+| 4 | 3 | 51 | 42 | 41 |
+| 5 | 1 | 46 | 45 | 51 |
+| 6 | 2 | 51 | 48 | 47 |
+
+Counts pool earned and unearned money within each column. To calculate accuracy separately by treatment, group by `treatmenttype` and `period` and take the proportion with `error == 0`. The [codebook](data/CODEBOOK.md) explains treatment codes and the distinction between displayed company numbers and internal fee ranks.
+
+The [z-Tree programs](experimental_materials/ztree/) contain the fee parameters and display logic. The [opportunity cost file](experimental_materials/fee_parameters/opportunity_costs_by_round.csv) reports compounded losses and uses internal company numbers in fee order. Use the table above for the correct on-screen choices.
+
+The [Complex–Unearned instructions](experimental_materials/instructions/instructions_complex_unearned.pdf) show the worker exchange rate of `$E7,000` per Australian dollar. Students received one Australian dollar per `$E10,000`. The trial field `conversion` records the applicable rate.
 
 ---
 
@@ -164,7 +188,7 @@ Both pipelines produce Tables 1–8, Figures 2–5 and the reconstructed Figure 
 4. **Minor rounding/transcription notes:**
    - **Table 2 & Table 7:** Complex-Unearned students "No error" is `56.67%` (printed as `56%`).
    - **Table 5:** Exact estimates match the authors' 2015 Stata estimation log to 7 significant digits; three printed cells differ by `0.01` due to manual rounding (`male` in Error Model 2: `0.0026` printed `0.01`; `1/Round` in Account Z Model 1: `-0.8347` printed `-0.84`; `Higher ed.` in Account Z Model 2: `-0.0019` printed `-0.01`).
-   - **Table 6 (p. 43).** The worker age sample standard deviation is 7.0947596 years, which rounds to 7.09. The printed table reports 7.10. The age comparison has p < 0.0001, displayed as 0.0000 at four decimal places.
+   - **Table 6 (p. 44).** The worker age sample standard deviation is 7.0947596 years, which rounds to 7.09. The printed table reports 7.10. The age comparison has p < 0.0001, displayed as 0.0000 at four decimal places.
    - **Section 2.1 (p. 37):** Minimum student take-home earnings across rounds is `$28.326` (printed `$28.32`).
 
 ---
