@@ -1,6 +1,6 @@
 # Replication Package: Complexity and Asset Legitimacy in Retirement Investment
 
-This repository contains disclosure-controlled data, analysis code (Stata and open-source Python), automated verification suite, and experimental materials to replicate:
+This repository contains the [trial data](data/raw/experiment_raw.csv), [fee tables and answer key](experimental_materials/fee_parameters/displayed_fees.csv), [accuracy counts](experimental_materials/fee_parameters/problem_accuracy.csv), [codebook](data/CODEBOOK.md), experimental materials and Stata and Python analyses for the following paper.
 
 > Tse, Alan, Lana Friesen, and Kenan Kalaycı (2016). "Complexity and asset legitimacy in retirement investment." *Journal of Behavioral and Experimental Economics*, 60, 35–48.  
 > DOI: [https://doi.org/10.1016/j.socec.2015.12.001](https://doi.org/10.1016/j.socec.2015.12.001)
@@ -22,65 +22,6 @@ This repository contains disclosure-controlled data, analysis code (Stata and op
 ## Overview
 
 Using a computerized laboratory experiment at the University of Queensland (120 student participants across 4 treatments + 71 worker participants across 2 complex treatments, each making 6 independent retirement investment decisions; `N = 1,146` subject–round observations), the paper examines how **fee structure complexity** and **asset legitimacy** (earned via a real-effort encryption task vs. unearned "house" money) affect fee-minimization errors, reliance on the dominated default option, and portfolio risk choice.
-
----
-
-## Prominent Replication Note: Table 6 Worker Financial Literacy Coding
-
-> **Important Substantive Audit Finding (Table 6 — Workers vs. Students):**  
-> All 19 worker participants in **Session 8** (subjects 173–191, Complex-Earned) have missing responses (`.`) for the three pre-experiment financial literacy questions (`financial_e1`–`financial_e3`). In the original Stata analysis, evaluating `finq_numerrors > 0` without excluding missing values coded all 19 missing observations as `1` (error).
->
-> | Worker Financial Literacy Error (Table 6) | Published Coding (`finq_errorI`) | Complete Cases (`finq_errorI_nonmissing`) |
-> |---|---:|---:|
-> | Workers mean (SD) | 0.44 (0.50) | 0.23 (0.43) |
-> | Workers N | 71 | 52 |
-> | Complex students mean (SD), N = 60 | 0.17 (0.38) | 0.17 (0.38) |
-> | Wilcoxon rank-sum p-value | `0.0009` (`p < 0.05`) | `0.3966` (not significant) |
->
-> - **Inference impact:** Excluding missing Session 8 responses eliminates the statistically significant difference in financial literacy errors between workers and students in Table 6. Note also that the complete-case estimate (`N = 52`) warrants caution because an entire worker session (one of two Complex-Earned worker sessions) is missing.
-> - **No impact on Table 5:** All 120 student participants have complete financial literacy records, so all Table 5 regression estimates are completely unaffected.
-> - Both `finq_errorI` (reproducing published Table 6) and `finq_errorI_nonmissing` (complete-case check) are exported in `output/tables/table6_students_vs_workers.csv`.
-
----
-
-## Repository Structure
-
-```text
-retirement-investment-tse-friesen-kalayci-2016/
-├── CITATION.cff                       # Citation metadata and preferred article citation
-├── README.md                          # Documentation, citation, instructions, and replication notes
-├── LICENSE                            # Dual license: MIT (code) + CC-BY-4.0 (data & materials)
-├── master.do                          # Single entry-point Stata replication script
-├── data/
-│   ├── CODEBOOK.md                    # Variable dictionary (raw and processed datasets)
-│   ├── raw/
-│   │   ├── experiment_raw.dta         # Disclosure-controlled base dataset (Stata 13+ format)
-│   │   ├── table6_age_summary.csv    # Aggregate inputs for the Table 6 age comparison
-│   │   └── experiment_raw.csv         # Non-proprietary CSV mirror of experiment_raw.dta
-│   └── processed/
-│       ├── analysis_data.dta          # Created by code/01_clean_data.do
-│       └── analysis_data.csv          # Created by code/01_clean_data.do
-├── code/
-│   ├── 01_clean_data.do               # Constructs all analysis variables from experiment_raw.dta
-│   ├── 02_tables_summary.do           # Reproduces Tables 1, 2, 3, 4, 6, 7, 8 & sample statistics
-│   ├── 03_nonparametric_tests.do      # Reproduces all Wilcoxon rank-sum & signed-rank tests
-│   ├── 04_regressions.do              # Reproduces Table 5 (RE Probit) & Sec. 3.4 robustness checks
-│   ├── 05_figures.do                  # Reproduces Figures 2–5 and intended Figure 6 (PNG & PDF)
-│   └── python/
-│       ├── replicate_tables_figures.py # Open-source Python companion (Tables 1–8 & Figures 2–6)
-│       ├── expected_layout.json      # Expected columns, rows and Table 5 blanks
-│       ├── verify_replication.py       # Automated consistency, cross-language & hygiene checks
-│       └── requirements.txt            # Python package requirements
-├── output/
-│   ├── tables/                        # Stata-generated CSV tables (local .log files gitignored)
-│   ├── figures/                       # Stata-generated PNG and PDF figures
-│   └── python/                        # Python-generated CSV tables and PNG/PDF figures
-└── experimental_materials/
-    ├── instructions/                  # Experimental instructions (PDF) for all treatments
-    ├── ztree/                         # z-Tree program (.ztt) and questionnaire (.ztq) files
-    └── fee_parameters/
-        └── opportunity_costs_by_round.csv  # Compounded opportunity costs (AUD) by round & option
-```
 
 ---
 
@@ -114,7 +55,11 @@ Participants could choose any account (X, Y or Z) according to their risk prefer
 
 Counts pool earned and unearned money within each column. To calculate accuracy separately by treatment, group by `treatmenttype` and `period` and take the proportion with `error == 0`. The [codebook](data/CODEBOOK.md) explains treatment codes and the distinction between displayed company numbers and internal fee ranks.
 
-The [z-Tree programs](experimental_materials/ztree/) contain the fee parameters and display logic. The [opportunity cost file](experimental_materials/fee_parameters/opportunity_costs_by_round.csv) reports compounded losses and uses internal company numbers in fee order. Use the table above for the correct on-screen choices.
+[Displayed fees and correct answers](experimental_materials/fee_parameters/displayed_fees.csv) cover all 18 combinations of format, contribution and round. [Problem accuracy](experimental_materials/fee_parameters/problem_accuracy.csv) gives counts and percentages for each treatment, contribution and round. See the [original Round 1 Complex screenshot](experimental_materials/round1_complex.png) for the screen layout.
+
+Two Complex–Earned workers (`subject` 184 and 187, footnote 13) invested 3,500 experimental dollars each year. All other participants invested 5,000. The two workers saw a different contribution amount and weekly default fee. Their correct company sequence was unchanged.
+
+The [fee guide](experimental_materials/fee_parameters/README.md) explains how to join the files and calculate costs. Use [costs by group](experimental_materials/fee_parameters/opportunity_costs_by_group.csv) for all variants. The [wide cost table](experimental_materials/fee_parameters/opportunity_costs_by_round.csv) covers Complex students only. Its internal company numbers indicate fee rank. The [session guide](experimental_materials/ztree/README.md) documents program assignments and source limitations.
 
 The [Complex–Unearned instructions](experimental_materials/instructions/instructions_complex_unearned.pdf) show the worker exchange rate of `$E7,000` per Australian dollar. Students received one Australian dollar per `$E10,000`. The trial field `conversion` records the applicable rate.
 
@@ -150,7 +95,7 @@ After running both Stata and Python, run:
 ```bash
 python3 code/python/verify_replication.py
 ```
-The verifier checks table and figure presence, expected columns and row identifiers, missing cells, and numerical agreement across languages (tolerance 0.0002 for Table 5 and 0.000001 elsewhere). It checks the identities and z/p consistency of all 80 tests, six round-specific benchmarks, and selected table values. It also checks age suppression, excluded columns and common local path patterns. These checks cannot certify anonymity or permission to release the data. Figures are checked for presence only.
+The verifier checks displayed fees, answer keys, exposure counts and costs against the trials. It checks table and figure presence, expected columns and row identifiers, missing cells, and numerical agreement across languages (tolerance 0.0002 for Table 5 and 0.000001 elsewhere). It checks the identities and z/p consistency of all 80 tests, six round-specific benchmarks, and selected table values. It also checks age suppression, excluded columns and common local path patterns. These checks cannot certify anonymity or permission to release the data. Figures are checked for presence only.
 
 ---
 
@@ -171,7 +116,7 @@ Both pipelines produce Tables 1–8, Figures 2–5 and the reconstructed Figure 
 | **Table 7** (Aggregate error rates of workers) | `code/02_tables_summary.do` | `output/tables/table7_worker_error_rates.csv` |
 | **Table 8** (Average account choices of workers) | `code/02_tables_summary.do` | `output/tables/table8_worker_account_choices.csv` |
 | **All Wilcoxon rank-sum & signed-rank tests** (Secs. 3.2, 3.3, 4.2; Fns. 5, 10, 14) | `code/03_nonparametric_tests.do` | `output/tables/nonparametric_tests_summary.csv` |
-| **Figure 1** (Screenshot of investment task) | Experimental interface | See `experimental_materials/instructions/` |
+| **Figure 1** (Screenshot of investment task) | Experimental interface | [Round 1 Complex screen](experimental_materials/round1_complex.png) |
 | **Figure 2** (Error rate: Simple vs. Complex) | `code/05_figures.do` | `output/figures/Figure2_error_rate_simple_vs_complex.{png,pdf}` |
 | **Figure 3** (Default choices: Simple vs. Complex) | `code/05_figures.do` | `output/figures/Figure3_default_choice_simple_vs_complex.{png,pdf}` |
 | **Figure 4** (Error rates: Unearned vs. Earned) | `code/05_figures.do` | `output/figures/Figure4_error_rate_unearned_vs_earned.{png,pdf}` |
@@ -182,10 +127,13 @@ Both pipelines produce Tables 1–8, Figures 2–5 and the reconstructed Figure 
 
 ## Additional Replication Notes
 
+**Data corrections.** The [codebook](data/CODEBOOK.md) documents the Session 8 timing correction. The cost table was recalculated from trial balances to correct Account X in round 3, defaults in rounds 2–5 and two one-cent rounding differences in round 6. Neither change affects the paper’s statistical tables.
+
 1. **Published Figure 6 typesetting discrepancy (p. 42):** On p. 42 of the published article, the text states *"Fig. 6 shows Account Z choices in Simple only, and reveals a similar pattern to Fig. 5,"* while the typeset image printed as Fig. 6 is the Appendix instruction screenshot (*Investment choice in Complex*). This package reconstructs the intended bar chart (`Figure6_intended_accountZ_simple_only.{png,pdf}`) matching the round-by-round figures discussed in Section 3.3 (e.g., Round 6: 71% Simple-Earned vs. 44% Simple-Unearned, `p = 0.04`).
 2. **Table 6 — Standard deviations & expat rows:** The Table 6 footnote states "Standard errors in parentheses," whereas the values printed are **standard deviations**. Rows `Live long` (`liveausLONG`) and `Live short` (`liveausSHORT`) are computed conditional on non-Australian-born participants (`australian == 0`; `N = 33` complex students, `N = 36` workers).
-3. **Pooled vs. subject-average Wilcoxon tests:** All primary Section 3.2 and 3.3 comparisons use subject-level averages (`N = 120` or `60`), while four secondary tests reported in the published text correspond to pooled observation-level Wilcoxon rank-sum tests: Footnote 5 (earnings: `p = 0.0001` Complex, `p = 0.0457` Earned), Section 3.3 p. 41 (Account Y: `p = 0.0787`), Section 4.2 p. 44 (Workers vs. Students overall error: `p = 0.1327`), and Section 4.2 p. 44 (Workers Earned vs. Unearned: `p = 0.1770`, `0.5825`, `0.4872`). Script `code/03_nonparametric_tests.do` exports **both** pooled and subject-average versions for all four comparisons.
-4. **Minor rounding/transcription notes:**
+3. **Table 6 financial literacy (p. 44).** The published coding counted missing responses from all 19 workers in Session 8 as errors. [The worker error rate](output/tables/table6_students_vs_workers.csv) was 44% under that coding (71 workers, p = 0.0009 versus students) and 23% among the 52 respondents (p = 0.3966). This changes the inference for this descriptive comparison only. The treatment results and student-only regressions are unaffected.
+4. **Pooled vs. subject-average Wilcoxon tests:** All primary Section 3.2 and 3.3 comparisons use subject-level averages (`N = 120` or `60`), while four secondary tests reported in the published text correspond to pooled observation-level Wilcoxon rank-sum tests: Footnote 5 (earnings: `p = 0.0001` Complex, `p = 0.0457` Earned), Section 3.3 p. 41 (Account Y: `p = 0.0787`), Section 4.2 p. 44 (Workers vs. Students overall error: `p = 0.1327`), and Section 4.2 p. 44 (Workers Earned vs. Unearned: `p = 0.1770`, `0.5825`, `0.4872`). Script `code/03_nonparametric_tests.do` exports **both** pooled and subject-average versions for all four comparisons.
+5. **Minor rounding/transcription notes:**
    - **Table 2 & Table 7:** Complex-Unearned students "No error" is `56.67%` (printed as `56%`).
    - **Table 5:** Exact estimates match the authors' 2015 Stata estimation log to 7 significant digits; three printed cells differ by `0.01` due to manual rounding (`male` in Error Model 2: `0.0026` printed `0.01`; `1/Round` in Account Z Model 1: `-0.8347` printed `-0.84`; `Higher ed.` in Account Z Model 2: `-0.0019` printed `-0.01`).
    - **Table 6 (p. 44).** The worker age sample standard deviation is 7.0947596 years, which rounds to 7.09. The printed table reports 7.10. The age comparison has p < 0.0001, displayed as 0.0000 at four decimal places.

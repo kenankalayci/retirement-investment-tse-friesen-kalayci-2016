@@ -34,6 +34,7 @@ This codebook describes the variables in `data/raw/experiment_raw.{dta,csv}` (89
 |---|---|---|
 | `account` | Raw & Processed | Chosen account: `0` = Default (out of time / passive), `1` = Account X (defensive: 6.23%–7.31%), `2` = Account Y (balanced: 4.23%–9.81%), `3` = Account Z (high growth: 2.13%–14.51%), `4` = Default (active choice). |
 | `company` | Raw & Processed | Displayed choice. `0` = timeout, `1`–`3` = company number on screen, `4` = explicitly selected default. The lowest-fee company in rounds 1–6 was respectively 3, 1, 2, 3, 1, 2. |
+| `button` | Raw & Processed | On-screen response. 0 = timeout, 10 = explicit default. Buttons 1–3, 4–6 and 7–9 select displayed companies 1, 2 and 3 respectively, with X, Y, Z in order within each group. |
 | `c_n_a` | Raw & Processed | Internal choice code. Within each group, codes follow account order X, Y, Z. Codes 1–3 denote the highest fee, 4–6 the middle fee and 7–9 the lowest fee. Code 0 denotes a timeout and 10 an explicit default. |
 | `error` | Raw & Processed | Detailed error classification: `0` = No error (lowest fee), `1` = Second lowest fee, `2` = Highest fee, `3` = Default (active choice), `4` = Default (passive / out of time). |
 | `err_cat` | Processed | 4-category error variable combining active & passive defaults (`0`–`3`, used in Tables 1, 2, 7). |
@@ -44,16 +45,27 @@ This codebook describes the variables in `data/raw/experiment_raw.{dta,csv}` (89
 | `return`, `return_take_home` | Raw & Processed | 30-year accumulated closing balance in experimental dollars (`$E`) and Australian dollars (`AUD`). |
 | `total_fee`, `total_fee_take_home` | Raw & Processed | Total fees paid over 30 years in `$E` and `AUD`. |
 | `oppcost`, `oppcost_take_home` | Raw & Processed | Opportunity cost (compounded closing-balance loss relative to lowest-fee option for chosen account type) in `$E` and `AUD`. |
+| `return_perc` / `fee_perc` | Raw & Processed | Closing balance as a percentage of the best balance, and fees as a percentage of the lowest fees within the account. Defaults use X as the benchmark. |
+| `oppcost_fee` / `oppcost_fee_take_home` | Raw & Processed | Excess fees relative to the cheapest option in the account, in experimental dollars and AUD. |
+| `d_min_oppcost_fee` / `d_min_oppcost_fee_take_home` | Raw & Processed | Default fees minus fees of the most expensive X option, in experimental dollars and AUD. Zero for nondefaults. |
+| `d_min_oppcost_return` / `d_min_oppcost_return_take_home` | Raw & Processed | Lowest X balance minus default balance, in experimental dollars and AUD. Zero for nondefaults. |
+| `timeoksimplecaseok` / `timeokcomplexcaseok` | Raw & Processed | z-Tree OK timing fields for the Simple and Complex investment screens. A dash marks an unavailable screen. |
+| `timeokreturnsummaryok` / `timeokfinalscreenok` | Raw & Processed | z-Tree OK timing fields for the return summary and final screen. The final field is numeric with missing values for unavailable observations. |
 | `conversion` | Raw & Processed | Exchange rate (`10000` `$E/AUD` for students; `7000` `$E/AUD` for workers). |
 | `return_default`, `return_x1`–`return_z3`, `total_fee_default`, `total_fee_x1`–`total_fee_z3` | Raw & Processed | Counterfactual 30-year closing balances and fees for all 10 available options in each round. For each account, suffixes 1, 2 and 3 denote highest, middle and lowest fees respectively. Displayed company numbers rotate across rounds. |
 
 ---
+
+**Timing correction.** Session 8 omitted the Simple-screen column in its original export. This shifted four timing fields in the historical analysis file, including a closing balance in `timeokfinalscreenok`. The public files align all 114 affected records by screen name with the original export and mark the absent Simple screen with a dash. No reported analysis uses these fields. Do not interpret the raw OK values as elapsed decision times without checking the screen timer.
+
+**Fee tables.** See the [fee guide](../experimental_materials/fee_parameters/README.md) for the mapping of identifiers, contribution amounts and displayed choices. The `oppcost` variables measure positive losses. The supplementary cost files express the same comparison as a signed difference.
 
 ## 3. Encryption Task, Comprehension Quiz, and Financial Literacy
 
 | Variable | Dataset | Values / Description |
 |---|---|---|
 | `encoded` | Raw & Processed | Number of words encoded in the 10-minute real-effort encryption task (`Earned` treatments only; missing in `Unearned`). |
+| `financial_a1`–`financial_a3` / `quiz_a1`–`quiz_a4` | Raw & Processed | Recorded response codes for the financial literacy and comprehension items. Zero indicates a correct answer. Positive values identify incorrect alternatives. Missing values indicate unavailable or inapplicable items. |
 | `quiz_e1`–`quiz_e4` | Raw & Processed | Comprehension quiz error indicators (`1` = wrong, `0` = correct). `quiz_e1` (contribution fee) and `quiz_e3` (rebate definition) apply to Complex treatments only. |
 | `quiz_NumError`, `quizerrI` | Processed | Count and binary indicator (`> 0`) of comprehension quiz errors. |
 | `financial_e1`–`financial_e3` | Raw & Processed | Pre-experiment financial literacy error indicators (`1` = wrong, `0` = correct) for the 3 questions in the Appendix. Missing for Session 8 (19 workers, subjects 173–191). |

@@ -25,6 +25,7 @@ import re
 import numpy as np
 import pandas as pd
 from scipy import stats
+from fee_tables import check_fees
 
 
 if not __debug__:
@@ -167,7 +168,7 @@ def check_published_benchmarks() -> None:
 def check_privacy_and_hygiene() -> None:
     for stem in ("raw/experiment_raw", "processed/analysis_data"):
         base = ROOT / "data" / stem
-        frames = [pd.read_csv(base.with_suffix(".csv")),
+        frames = [pd.read_csv(base.with_suffix(".csv"), dtype={"timeokreturnsummaryok": str}),
                   pd.read_stata(base.with_suffix(".dta"), convert_categoricals=False)]
         if stem.startswith("processed/"):
             frames[0]["subjecttype"] = frames[0]["subjecttype"].map({"Students": 1, "Workers": 2})
@@ -177,7 +178,12 @@ def check_privacy_and_hygiene() -> None:
             assert workers.sum() == 426 and len(frame) == 1146, stem
             assert frame["age"].isna().equals(workers), f"Wrong age suppression in {stem}"
             assert frame.groupby("subject").size().tolist() == [6] * 191, stem
-        for col in ("subject", "subjecttype", "age"):
+            session8 = frame["sessionid"] == "Session 8"
+            assert session8.sum() == 114
+            assert frame.loc[session8, "timeoksimplecaseok"].eq("-").all()
+            assert frame.loc[session8, "timeokfinalscreenok"].notna().sum() == 19
+        for col in ("subject", "subjecttype", "age", "timeoksimplecaseok", "timeokcomplexcaseok",
+                    "timeokreturnsummaryok", "timeokfinalscreenok"):
             pd.testing.assert_series_equal(frames[0][col], frames[1][col], check_dtype=False)
 
     # Look for common local home-directory patterns without embedding personal identifiers.
@@ -192,6 +198,7 @@ def check_privacy_and_hygiene() -> None:
 
 def main() -> int:
     check_files_exist()
+    check_fees()
     check_stata_vs_python()
     check_nonparametric_consistency()
     check_published_benchmarks()
